@@ -2,7 +2,7 @@ import { SpriteComponentData } from "./SpriteComponent";
 import { IComponentData } from "./IComponentData";
 import { IComponentBuilder } from "./IComponentBuilder";
 import { IComponent } from "./IComponent";
-import { BaseComponent } from "./baseComponent";
+import { BaseComponent } from "./BaseComponent";
 import { AnimatedSprite, AnimatedSpriteInfo } from "../graghics/AnimatedSprite";
 import { Shader } from "../gl/shaders/shader";
 

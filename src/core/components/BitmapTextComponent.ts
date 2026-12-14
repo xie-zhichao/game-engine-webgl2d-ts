@@ -2,7 +2,7 @@ import { Vector3 } from "../math/vector3";
 import { IComponentData } from "./IComponentData";
 import { IComponentBuilder } from "./IComponentBuilder";
 import { IComponent } from "./IComponent";
-import { BaseComponent } from "./baseComponent";
+import { BaseComponent } from "./BaseComponent";
 import { IMessageHandler } from "../message/IMessageHandler";
 import { Message } from "../message/message";
 import { Shader } from "../gl/shaders/shader";

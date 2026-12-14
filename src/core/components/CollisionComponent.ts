@@ -4,7 +4,7 @@ import { Rectangle2D } from "../graghics/shapes2D/Rectangle2D";
 import { Circle2D } from "../graghics/shapes2D/Circle2D";
 import { IComponentBuilder } from "./IComponentBuilder";
 import { IComponent } from "./IComponent";
-import { BaseComponent } from "./baseComponent";
+import { BaseComponent } from "./BaseComponent";
 import { CollisionManager } from "../collision/CollisionManager";
 import { Shader } from "../gl/shaders/shader";
 
