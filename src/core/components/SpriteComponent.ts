@@ -1,6 +1,6 @@
 import { IComponentData } from "./IComponentData";
 import { IComponent } from "./IComponent";
-import { BaseComponent } from "./baseComponent";
+import { BaseComponent } from "./BaseComponent";
 import { Sprite } from "../graghics/sprite";
 import { Shader } from "../gl/shaders/shader";
 import { IComponentBuilder } from "./IComponentBuilder";
